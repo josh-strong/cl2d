@@ -1,0 +1,13 @@
+# Dataset
+/data/
+
+# Experiment artifacts
+/results/
+*.pt
+*.pth
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
